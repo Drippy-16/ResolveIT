@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# .NET build files
+bin/
+obj/
+
+# Node.js
+node_modules/
+dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+
+# IDE files
+.vscode/
+.idea/
+.vs/
+
+# Logs
+*.log
+
+# Test results
+TestResults/
+coverage/
