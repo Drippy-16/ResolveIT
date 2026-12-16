@@ -1,7 +1,7 @@
 using ResolveIT.API.Enums;
 using System.ComponentModel.DataAnnotations;
 
-namespace ResolveIT.API.DTO;
+namespace ResolveIT.API.DTOs;
 
 public class CreateTicketDto
 {
